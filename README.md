@@ -1,6 +1,6 @@
 # Hi there, I'm David! 👋
 
-🎓 **Management Engineering @ University of Waterloo**  
+🎓 **Engineering @ University of Waterloo**  
 💼 **Member of Technical Staff @ 8090, Prev @ Cognichip & Loblaw Digital**
 
 ## What I'm passionate about:
